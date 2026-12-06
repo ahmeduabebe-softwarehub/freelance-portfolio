@@ -1,208 +1,204 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Freelance Portfolio | Web Developer</title>
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{
-  font-family:Arial,sans-serif;
-  background:#f7f8fc;
-  color:#20243a;
-  line-height:1.6
-}
-header{
-  background:#10182d;
-  color:white;
-  padding:18px 7%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  flex-wrap:wrap;
-  gap:12px
-}
-.logo{font-size:21px;font-weight:bold;color:#70d6bd}
-nav{display:flex;gap:15px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:14px}
-.hero{
-  background:#10182d;
-  color:white;
-  padding:75px 7%;
-  text-align:center
-}
-.hero h1{font-size:36px;margin-bottom:15px}
-.hero p{max-width:650px;margin:auto;color:#d5dbea}
-.btn{
-  display:inline-block;
-  background:#70d6bd;
-  color:#10182d;
-  padding:12px 22px;
-  border-radius:7px;
-  text-decoration:none;
-  font-weight:bold;
-  margin:20px 5px
-}
-section{padding:55px 7%}
-h2{text-align:center;margin-bottom:28px;font-size:27px}
-.about{text-align:center;max-width:750px;margin:auto}
-.cards,.projects{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:20px
-}
-.card,.project{
-  background:white;
-  padding:22px;
-  border-radius:12px;
-  box-shadow:0 3px 15px #0000000c
-}
-.card h3{margin-bottom:8px;color:#172a4d}
-.project img{
-  width:100%;
-  height:180px;
-  object-fit:cover;
-  border-radius:8px;
-  margin-bottom:12px
-}
-.project h3{margin-bottom:8px}
-.contact{
-  background:#e9f4f1;
-  text-align:center
-}
-.contact p{margin:10px}
-.contact a{color:#08785e;font-weight:bold}
-footer{
-  background:#10182d;
-  color:white;
-  text-align:center;
-  padding:20px
-}
-@media(max-width:600px){
- .hero h1{font-size:28px}
- header{justify-content:center}
- nav{justify-content:center}
- section{padding:40px 5%}
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nurweb Studio builds modern, mobile-friendly websites for businesses in Ethiopia and around the world.">
+  <title>Nurweb Studio | Website Development</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f6f8fc;
+      color: #1c2740;
+      line-height: 1.65;
+    }
+    a { text-decoration: none; }
+    header {
+      background: #101a32;
+      color: #fff;
+      padding: 17px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .logo { color: #72dec2; font-size: 23px; font-weight: 800; letter-spacing: .3px; }
+    nav { display: flex; gap: 18px; flex-wrap: wrap; }
+    nav a { color: #edf3ff; font-size: 14px; }
+    nav a:hover { color: #72dec2; }
+    .hero {
+      background: linear-gradient(135deg, #101a32, #1d355d);
+      color: #fff;
+      text-align: center;
+      padding: 82px 6% 76px;
+    }
+    .eyebrow {
+      display: inline-block;
+      color: #72dec2;
+      border: 1px solid #477d7a;
+      border-radius: 30px;
+      padding: 5px 13px;
+      margin-bottom: 18px;
+      font-size: 13px;
+    }
+    .hero h1 { max-width: 800px; margin: 0 auto 15px; font-size: clamp(30px, 6vw, 48px); line-height: 1.15; }
+    .hero p { max-width: 680px; margin: 0 auto; color: #dbe5f5; }
+    .actions { margin-top: 25px; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      background: #72dec2;
+      color: #10203a;
+      padding: 12px 21px;
+      border-radius: 8px;
+      font-weight: 700;
+    }
+    .btn.secondary { background: transparent; color: #fff; border: 1px solid #a9c1d9; }
+    section { padding: 58px 6%; }
+    h2 { text-align: center; margin-bottom: 13px; font-size: 29px; color: #152544; }
+    .section-intro { text-align: center; max-width: 720px; margin: 0 auto 30px; color: #5b6680; }
+    .about { max-width: 790px; margin: auto; text-align: center; }
+    .cards, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card, .project {
+      background: #fff;
+      padding: 23px;
+      border-radius: 13px;
+      box-shadow: 0 5px 22px rgba(22, 39, 70, .07);
+      border: 1px solid #e8edf5;
+    }
+    .card h3, .project h3 { color: #17345b; margin-bottom: 8px; }
+    .card p, .project p { color: #59657b; font-size: 15px; }
+    .project img {
+      width: 100%;
+      height: 185px;
+      object-fit: cover;
+      border-radius: 9px;
+      margin-bottom: 13px;
+      background: #edf1f7;
+    }
+    .contact { background: #eaf5f2; text-align: center; }
+    .contact-details { margin-top: 20px; display: grid; gap: 10px; }
+    .contact a { color: #08785e; font-weight: 700; overflow-wrap: anywhere; }
+    .contact-actions { margin-top: 22px; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    footer { background: #101a32; color: #dce5f2; text-align: center; padding: 23px 6%; font-size: 14px; }
+    @media (max-width: 620px) {
+      header { justify-content: center; text-align: center; }
+      nav { justify-content: center; gap: 12px; }
+      section { padding: 43px 5%; }
+      .hero { padding: 62px 5%; }
+    }
+  </style>
 </head>
 <body>
+  <header>
+    <div class="logo">Nurweb Studio</div>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-<header>
-  <div class="logo">NURWeb Studio</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+  <main>
+    <section class="hero" id="home">
+      <span class="eyebrow">Website Development · Ethiopia & Worldwide</span>
+      <h1>Your Business. Your Website. Your Growth.</h1>
+      <p>Nurweb Studio creates modern, mobile-friendly websites that help small businesses, entrepreneurs and online shops build their presence on the web.</p>
+      <div class="actions">
+        <a class="btn" href="#projects">View My Work</a>
+        <a class="btn secondary" href="#contact">Contact Nurweb Studio</a>
+      </div>
+    </section>
 
-<div class="hero" id="home">
-  <h1>Professional Websites for Your Business</h1>
-  <p>
-    I create modern, responsive and user-friendly
-    websites for small businesses and entrepreneurs.
-    Let's build your online presence!
-  </p>
-  <a class="btn" href="#projects">View My Work</a>
-  <a class="btn" href="#contact">Hire Me</a>
-</div>
+    <section id="about">
+      <h2>About Nurweb Studio</h2>
+      <p class="section-intro">Practical website solutions for businesses in Ethiopia and international markets.</p>
+      <div class="about">
+        <p>Nurweb Studio is a website development service focused on creating clear, useful and responsive websites for small businesses, entrepreneurs and startups. Our goal is to make it easier for customers to discover a business, explore its services or products, and get in touch.</p>
+      </div>
+    </section>
 
-<section id="about">
-  <h2>About Me</h2>
-  <div class="about">
-    <p>
-      Hello! I am a web developer focused on building
-      attractive and mobile-friendly websites.
-      I help businesses establish their online presence
-      with affordable website solutions.
-    </p>
-  </div>
-</section>
+    <section id="services">
+      <h2>Our Services</h2>
+      <p class="section-intro">Website services designed to help your business establish and improve its online presence.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>Business Websites</h3>
+          <p>Professional websites that introduce your business, explain your services and help customers contact you.</p>
+        </article>
+        <article class="card">
+          <h3>Online Store Websites</h3>
+          <p>Product catalogues and shopping experiences for businesses that want to display products online.</p>
+        </article>
+        <article class="card">
+          <h3>Mobile-Friendly Design</h3>
+          <p>Responsive layouts designed to work across smartphones, tablets and desktop screens.</p>
+        </article>
+        <article class="card">
+          <h3>Website Updates</h3>
+          <p>Basic content updates, layout improvements and help maintaining an existing website.</p>
+        </article>
+      </div>
+    </section>
 
-<section id="services">
-  <h2>My Services</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>Business Websites</h3>
-      <p>Professional websites for small and growing businesses.</p>
-    </div>
-    <div class="card">
-      <h3>Online Stores</h3>
-      <p>Product catalogs, shopping carts and online ordering.</p>
-    </div>
-    <div class="card">
-      <h3>Responsive Design</h3>
-      <p>Websites that work on phones, tablets and computers.</p>
-    </div>
-    <div class="card">
-      <h3>Website Maintenance</h3>
-      <p>Website updates, improvements and basic troubleshooting.</p>
-    </div>
-  </div>
-</section>
+    <section id="projects">
+      <h2>Our Portfolio</h2>
+      <p class="section-intro">A look at a website project developed for an online fashion business.</p>
+      <div class="projects">
+        <article class="project">
+          <img src="images/homepage.png" alt="ABC Fashion online store homepage">
+          <h3>ABC Fashion Online Store</h3>
+          <p>An online fashion store project featuring product listings, a shopping cart, checkout and order management.</p>
+        </article>
+        <article class="project">
+          <img src="images/products.png" alt="ABC Fashion product catalogue">
+          <h3>Product Catalogue</h3>
+          <p>A product display experience designed to help online shoppers browse items.</p>
+        </article>
+        <article class="project">
+          <img src="images/shopping-cart.png" alt="ABC Fashion shopping cart">
+          <h3>Shopping Cart</h3>
+          <p>A shopping feature that allows customers to select products before placing an order.</p>
+        </article>
+        <article class="project">
+          <img src="images/order-confirmation.png" alt="ABC Fashion order confirmation">
+          <h3>Order Management</h3>
+          <p>An order confirmation and shopping workflow for the online store.</p>
+        </article>
+        <article class="project">
+          <img src="images/admin-dashboard.png" alt="ABC Fashion administrator dashboard">
+          <h3>Admin Dashboard</h3>
+          <p>A dashboard for managing store products and customer orders.</p>
+        </article>
+      </div>
+    </section>
 
-<section id="projects">
-  <h2>My Portfolio Projects</h2>
-  <div class="projects">
+    <section class="contact" id="contact">
+      <h2>Let's Build Your Online Presence</h2>
+      <p class="section-intro">Have a business website project in Ethiopia or anywhere in the world? Get in touch to discuss what you need.</p>
+      <div class="contact-details">
+        <p>Email: <a href="mailto:ahmeduabebe@gmail.com">ahmeduabebe@gmail.com</a></p>
+        <p>WhatsApp: <a href="https://wa.me/251960837615" target="_blank" rel="noopener">+251 960 837 615</a></p>
+        <p>Serving customers in Ethiopia and internationally.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="btn" href="https://wa.me/251960837615" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        <a class="btn" href="mailto:ahmeduabebe@gmail.com">Send an Email</a>
+      </div>
+    </section>
+  </main>
 
-    <div class="project">
-      <img src="images/homepage.png" alt="ABC Fashion homepage">
-      <h3>ABC Fashion Online Store</h3>
-      <p>An online fashion store with product listings,
-      shopping cart, checkout and order management.</p>
-    </div>
-
-    <div class="project">
-      <img src="images/products.png" alt="Fashion products">
-      <h3>Product Catalog</h3>
-      <p>A product display experience designed
-      for online shoppers.</p>
-    </div>
-
-    <div class="project">
-      <img src="images/shopping-cart.png" alt="Shopping cart">
-      <h3>Shopping Cart</h3>
-      <p>A shopping experience that allows customers
-      to select products before ordering.</p>
-    </div>
-
-    <div class="project">
-      <img src="images/order-confirmation.png" alt="Order confirmation">
-      <h3>Order Management</h3>
-      <p>Customer order confirmation and
-      shopping workflow.</p>
-    </div>
-
-    <div class="project">
-      <img src="images/admin-dashboard.png" alt="Admin dashboard">
-      <h3>Admin Dashboard</h3>
-      <p>Product and order management
-      for the store administrator.</p>
-    </div>
-
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <h2>Let's Work Together</h2>
-  <p>Need a professional website for your business?</p>
-  <p>Email: <a href="mailto:ahmeduabebe@gmail.com">
-    ahmeduabebe@gmail.com</a></p>
-  <p>WhatsApp:
-    <a href="https://wa.me/251960837615">
-      Contact Me on WhatsApp</a>
-  </p>
-</section>
-
-<footer>
-  <p>© 2026 NURWeb Studio. All rights reserved.</p>
-  <p>Website Development Services</p>
-</footer>
-
+  <footer>
+    <p>© 2026 Nurweb Studio. All rights reserved.</p>
+    <p>Website Development Services · Ethiopia & Worldwide</p>
+  </footer>
 </body>
 </html>
